@@ -1,0 +1,6 @@
+transformers==4.35.0
+torch==2.1.0
+langdetect==1.0.9
+sentencepiece==0.1.99
+sacremoses==0.1.1
+fasttext-wheel
